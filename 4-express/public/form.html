@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>User Form</title>
+</head>
+<body>
+  <form id="userForm" method="POST" action="/submit">
+    <label for="name">Name</label><br>
+    <input id="name" name="name" type="text" required minlength="2" maxlength="50"
+           pattern="[A-Za-z\s]+" title="Only letters and spaces, 2-50 characters"><br><br>
+
+    <label for="email">Email</label><br>
+    <input id="email" name="email" type="email" required maxlength="254"
+           title="Enter a valid email address"><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
